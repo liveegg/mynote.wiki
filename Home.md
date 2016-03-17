@@ -1,6 +1,6 @@
 # [MyNote](http://ec2-52-79-133-197.ap-northeast-2.compute.amazonaws.com/)
-자신 만의 노트와 사진을 [마이노트](http://ec2-52-79-133-197.ap-northeast-2.compute.amazonaws.com/)에서 관리해 보세요.
-[마이노트](http://ec2-52-79-133-197.ap-northeast-2.compute.amazonaws.com/)는 데스크탑, 스마트폰 가리지 않고 어떤 단말기에서도 최고의 UX를 제공합니다.
+자신 만의 다이어리와 사진을 [마이노트](http://ec2-52-79-133-197.ap-northeast-2.compute.amazonaws.com/)에서 작성해 보세요.
+[마이노트](http://ec2-52-79-133-197.ap-northeast-2.compute.amazonaws.com/)는 데스크탑, 스마트폰을 가리지 않고 어떤 단말기에서도 최고의 UX를 제공합니다.
 
 # MyNote Stack
 - [AWS](https://aws.amazon.com/ko/)
